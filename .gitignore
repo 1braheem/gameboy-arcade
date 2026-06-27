@@ -1,0 +1,15 @@
+.DS_Store
+.vs/
+x64/
+lib/
+gameboy
+Final Project/x64/
+Final Project/*.zip
+Final Project/*.user
+Final Project/highscore.txt
+*.exe
+*.obj
+*.o
+*.pdb
+*.log
+
